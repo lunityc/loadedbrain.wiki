@@ -2,13 +2,13 @@
 
 Tested Unity Remote 4 with Unity 5 on a Samsung Galaxy Note 4 running Android 5.01.
 
-Continues Unity Remote Test which displays the time on the screen. In addition, responds to touch taps on the screen with a small explosion of stars.
+Continues Unity Remote Test which displays the time on the screen as a simple test. In addition, this build responds to touch taps on the screen with a small explosion of stars, multi-touch swiping gestures with rainbow trails, and pinching to control the emission rate of a particle vortex.
 
-To add this feature, I followed the "Unity and touch controls" Tutorial at 
+To add these features, I followed the "Unity and touch controls" Tutorial at 
 
         pixelnest.io/tutorials/unity-touch-controls 
 
-They provided some prefab parameters and the following scripts:
+They provided some prefab parameters and the following scripts. However, the code below didn't work for me out of the box. The particle effects were rebellious against positioning, the vortex in particular. I had to attach the particle system to a game object in order to instantiate it in a spherical shape where I wanted it, otherwise the effect would leave an interpolated trail from the transform origin to the touch position. Then retrieve the child component to dynamically change the emission rate. 
 
 ### TouchEffects
 
