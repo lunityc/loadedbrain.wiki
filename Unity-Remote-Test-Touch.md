@@ -1,4 +1,4 @@
-## [Unity Remote Test Touch](https://github.com/lunityc/loadedbrain/tree/master/UnityRemoteTestTouch)
+### [Unity Remote Test Touch](https://github.com/lunityc/loadedbrain/tree/master/UnityRemoteTestTouch)
 
 Tested Unity Remote 4 with Unity 5 on a Samsung Galaxy Note 4 running Android 5.01.
 
