@@ -8,9 +8,9 @@ To add these features, I followed the "Unity and touch controls" Tutorial at
 
         pixelnest.io/tutorials/unity-touch-controls 
 
-They provided some prefab parameters and the following scripts. However, the code below didn't work for me out of the box. The particle effects were rebellious against positioning, the vortex in particular. I had to attach the particle system to a game object in order to instantiate it in a spherical shape where I wanted it, otherwise the effect would leave an interpolated trail from the transform origin to the touch position. Then retrieve the child component to dynamically change the emission rate. 
+They provided some prefab parameters and the following scripts. However, the code below didn't work for me out of the box. The particle effects were rebellious against positioning, the vortex in particular. I had to attach the particle system to a game object in order to instantiate it in a spherical shape where I wanted it, otherwise the effect would leave an interpolated trail from the transform origin to the touch position. Then retrieve the child component to dynamically change the emission rate. You can compare my versions [TouchEffects](https://github.com/lunityc/loadedbrain/blob/master/UnityRemoteTestTouch/Assets/script/TouchEffects.cs) and [TouchControl](https://github.com/lunityc/loadedbrain/blob/master/UnityRemoteTestTouch/Assets/script/TouchControl.cs) to their originals below.
 
-### TouchEffects
+### SpecialEffectsScript (TouchEffects)
 
 		using UnityEngine;
 
@@ -100,7 +100,7 @@ They provided some prefab parameters and the following scripts. However, the cod
 		  }
 		}
 
-### TouchControl
+### GameScript (TouchControl)
 
 		using System.Collections.Generic;
 		using UnityEngine;
