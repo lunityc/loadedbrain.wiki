@@ -5,6 +5,7 @@ Tested Unity Remote 4 with Unity 5 on a Samsung Galaxy Note 4 running Android 5.
 Continues Unity Remote Test which displays the time on the screen. In addition, responds to touch taps on the screen with a small explosion of stars.
 
 To add this feature, I followed the "Unity and touch controls" Tutorial at 
+
         pixelnest.io/tutorials/unity-touch-controls 
 
 They provided some prefab parameters and the following scripts:
