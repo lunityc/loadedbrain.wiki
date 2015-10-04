@@ -6,15 +6,15 @@ Builds on Unity Remote Test which displays the time on the screen.
 
 In addition, responds to touch taps on the screen with a small explosion of stars.
 
-I followed the "Unity and touch controls" Tutorial at < http://pixelnest.io/tutorials/unity-touch-controls/ > to add this feature.
+To add this feature, I followed the "Unity and touch controls" Tutorial at < pixelnest.io/tutorials/unity-touch-controls >.
 
 They provided the following scripts:
 
-    `using System.Collections.Generic;
-using UnityEngine;
+`using System.Collections.Generic;
+ using UnityEngine;
 
-public class GameScript : MonoBehaviour
-{
+ public class GameScript : MonoBehaviour
+ {
   private Dictionary<int, GameObject> trails = new Dictionary<int, GameObject>();
   private Touch pinchFinger1, pinchFinger2;
   private ParticleSystem vortex;
